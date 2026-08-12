@@ -1,0 +1,14 @@
+
+
+import React from 'react'
+import { startNewChat } from '@/features/home/actions/start-new-chat'
+import { redirect } from 'next/navigation'
+const Page = async () => {
+  const conversationId = await startNewChat();
+
+  redirect(`/c/${conversationId}`);
+
+
+}
+
+export default Page;
