@@ -61,6 +61,7 @@ export async function POST(req: Request) {
                 try {
                     await saveChatMessages(id, finalMessages, { updateTitle: false })
                 } catch (error) {
+                    console.log("there was some error")
                     console.error(error);
                 }
             }
